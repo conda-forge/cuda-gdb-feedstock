@@ -22,7 +22,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 0
+  number: 1
   # Combined into one key: conda-build ORs independent selector-tagged skips, but the
   # recipe parsers conda-forge lints with read the YAML literally and reject the
   # repeated key. For the highest supported python we also build the no-python variant.
